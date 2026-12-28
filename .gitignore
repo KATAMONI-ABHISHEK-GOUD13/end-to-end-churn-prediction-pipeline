@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated artifacts (recreated by train.py)
+models/*.joblib
+models/schema.json
