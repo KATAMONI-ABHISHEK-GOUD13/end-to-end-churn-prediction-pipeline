@@ -47,8 +47,8 @@ month-to-month contracts churning at 42.7% vs 2.8% for two-year contracts.
 ## Setup
 
 ```bash
-git clone https://github.com/<you>/azentrix-fullstack-task2.git
-cd azentrix-fullstack-task2
+git clone https://github.com/KATAMONI-ABHISHEK-GOUD13/end-to-end-churn-prediction-pipeline.git
+cd end-to-end-churn-prediction-pipeline
 
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 python -m pip install --upgrade pip
@@ -56,6 +56,9 @@ python -m pip install -r requirements.txt
 ```
 
 ## Usage
+
+Trained model and schema files are not included in the repository. Run training below before using prediction or the web UI.
+
 
 ### Train (regenerates all plots, metrics, and the saved model)
 ```bash
